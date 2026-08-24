@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flavio Lage</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <div class="container">
+    <nav>
+        <ul>
+          <li>
+            <a class="aba aba--sobre" href="#sobre">
+        <span class="aba__indice"></span> <strong>Sobre</strong>
+            </a>
+          </li>
+          <li>
+            <a class="aba aba--sobre" href="#hobbies">
+        <span class="aba__indice">  </span> <Strong>Hobbies</Strong>
+            </a>
+          </li>
+          <li>
+            <a class="aba aba--sobre" href="#contato">
+        <span class="aba__indice">  </span> <strong>Contato</strong>       
+          </a>
+          </li>
+      </ul>
+    </nav>
+        <header>
+        <div class="center">
+        <img src="./img/foto perfil.png"></img>
+        </div>
+        <div class="center">
+        <h1>Flavio Lage</h1>
+        </div>
+        <h2>Programador Frontend</h2>
+    </header> 
+
+   <main class="pagina">
+    <section id="sobre" class="folha folha--sobre">
+      <div class="folha__conteudo folha__conteudo--sobre">
+        <div class="sobre__texto">
+          <h2 class="titulo-marcador">
+            Olá, seja bem vindo ao meu portifólio!
+          </h2>
+          <p class="etiqueta"><Strong>Quem eu sou?</Strong></p>
+          <p class="paragrafo">
+            Sou Estudante de <strong>Programação Frontend</strong>, curioso por natureza e sempre com
+            um caderno novo pela metade. Este site é meu cantinho na internet para contar um
+            pouco sobre quem eu sou, o que gosto de fazer e como você pode falar comigo.
+          </p>
+          <p class="paragrafo">
+            Gosto de aprender coisas novas, resolver problemas do dia a dia e, de vez em
+            quando.
+            <em>Estou em busca de novos conhecimentos para me motivar e mergulhar nesse mundo desconhecido.</em>
+          </p>
+        </div>
+
+        <aside class="ficha" aria-label="Ficha rápida">
+          <div class="ficha__pino" aria-hidden="true"></div>
+          <h3 class="ficha__titulo">Ficha rápida</h3>
+            <li><span>Nome</span><strong> Flavio Lage</strong></li>
+            <li><span>Curso/Série</span><strong> Programador Frontend </strong></li>
+            <li><span>Cidade</span><strong> Rio de Janeiro </strong></li>
+            <li><span>Idade</span><strong> 39 anos</strong></li>
+        </aside>
+      </div>
+    </section>
+            <section id="hobbies" class="folha folha--hobbies">
+      <div class="folha__conteudo">
+        <h2 class="titulo-marcador titulo-marcador--claro">
+          <span class="marcador marcador--claro">hobbies</span>
+        </h2>
+                <div class="mural" aria-label="Mural de hobbies">
+          <article class="postit postit--1">
+            <span class="postit__icone" aria-hidden="true"></span>
+            <h3>Cursos Práticos <display:flex>📚</display:flex>
+            </h3>
+            <p>Todos os tipos de trabalhos manuais, mecânica, elétrica, hidráulica, programação, automatização e etc...
+            </p>
+          </article>
+          <article class="postit postit--2">
+            <span class="postit__icone" aria-hidden="true"></span>
+            <h3>Jogos <display:flex>🎮</display:flex>
+            </h3>
+            <p>Jogos de Tabuleiro, jogos de Cartas, Jogos de Vídeo-Game - Tiro, Aventura e Carro</p>
+          </article>
+          <article class="postit postit--3">
+            <span class="postit__icone" aria-hidden="true"></span>
+            <h3>Esportes <display:flex></display:flex></h3>
+            <p> Ex-Jogador de Basquete e jogador Master atualmente.</p>
+          </article>
+          <article class="postit postit--4">
+            <span class="postit__icone" aria-hidden="true"></span>
+            <h3>Música <display:flex>🎵</display:flex></h3>
+            <p>Bossa Nova, MPB, Rock/Pop Nacional e Internacional, Rap/Hiphop, Reggae</p>
+          </article>
+    </section>
+          <section>
+            <h2>Contato</h2>
+            <p>
+                <section id="contato" class="folha folha--contato">
+      <div class="folha__conteudo folha__conteudo--contato">
+        <div class="contato__intro">
+          
+          <h3 class="titulo-marcador">
+            Vamos <span class="marcador">conversar</span>?
+          </h3>
+          <p class="paragrafo">
+          </p>
+        </div>
+
+        <form class="worksheet" id="form-contato" novalidate>
+          <div class="worksheet__campo">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" placeholder="Como você se chama?">
+            <span class="worksheet__erro" id="erro-nome" role="alert"></span>
+          </div>
+
+          <div class="worksheet__campo">
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" placeholder="voce@exemplo.com">
+            <span class="worksheet__erro" id="erro-email" role="alert"></span>
+          </div>
+
+          <div class="worksheet__campo">
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" name="mensagem" rows="15" placeholder="Escreva sua mensagem..."></textarea>
+            <span class="worksheet__erro" id="erro-mensagem" role="alert"></span>
+          </div>
+
+          <button type="submit" class="carimbo-btn">Enviar</button>
+
+          <p class="worksheet__status" id="status-envio" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+            </p>
+        </section>
+    </main>
+    <footer>
+        <a href="https://github.com/FlavioLage15/Meu-Site-Pessoal" target="_blank" rel="noopener noreferrer">
+           <img src="./img/github-icon-2.svg"></img>
+           <p>Github</p> 
+        </a>
+    </footer>
+  </div>
+    
+</body>
+</html>
